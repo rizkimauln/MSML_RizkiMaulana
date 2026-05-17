@@ -1,0 +1,14 @@
+{
+    "best_params": {
+        "max_depth": 20,
+        "min_samples_leaf": 4,
+        "min_samples_split": 2,
+        "n_estimators": 100
+    },
+    "cv_score": 0.7801279488204719,
+    "test_accuracy": 0.7532467532467533,
+    "test_precision": 0.6739130434782609,
+    "test_recall": 0.5740740740740741,
+    "test_f1": 0.62,
+    "test_roc_auc": 0.8212962962962963
+}
